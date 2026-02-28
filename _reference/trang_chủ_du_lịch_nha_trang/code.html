@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang chủ Du lịch Nha Trang</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "primary-dark": "#0e62b8",
+                        "accent": "#fdfaf0",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101922",
+                        "text-main": "#0d141b",
+                        "text-muted": "#4c739a",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"],
+                        "body": ["Be Vietnam Pro", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8; 
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main antialiased selection:bg-primary/20 selection:text-primary">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header / Navbar -->
+<header class="sticky top-0 z-50 w-full border-b border-[#e7edf3] bg-white/90 backdrop-blur-md px-4 py-3 dark:border-gray-800 dark:bg-background-dark/90">
+<div class="mx-auto flex max-w-7xl items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<div class="flex size-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+</div>
+<div class="hidden flex-col sm:flex">
+<h1 class="text-xl font-black leading-tight tracking-tight text-primary">Nha Trang Tourist</h1>
+<span class="text-xs font-medium text-text-muted">Trải nghiệm trọn vẹn</span>
+</div>
+</div>
+<nav class="hidden items-center gap-8 lg:flex">
+<a class="text-sm font-semibold text-primary transition-colors hover:text-primary-dark" href="#">Trang chủ</a>
+<a class="text-sm font-medium text-text-main transition-colors hover:text-primary" href="#">Tour đảo</a>
+<a class="text-sm font-medium text-text-main transition-colors hover:text-primary" href="#">Khách sạn</a>
+<a class="text-sm font-medium text-text-main transition-colors hover:text-primary" href="#">Combo tiết kiệm</a>
+<a class="text-sm font-medium text-text-main transition-colors hover:text-primary" href="#">Cẩm nang</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden items-center justify-center gap-2 rounded-lg bg-primary/10 px-4 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary/20 md:flex">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span class="whitespace-nowrap">1900 1234</span>
+</button>
+<button class="flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-primary/20 transition-transform hover:scale-105 hover:bg-primary-dark active:scale-95">
+                        Đặt ngay
+                    </button>
+<!-- Mobile Menu Button -->
+<button class="flex items-center justify-center rounded-lg p-2 text-text-main hover:bg-slate-100 lg:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative">
+<div class="relative flex min-h-[500px] flex-col items-center justify-center bg-cover bg-center bg-no-repeat px-4 py-20 lg:min-h-[600px]" data-alt="Stunning aerial view of Nha Trang beach with turquoise water and white sand" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFKl0rUT579NAyfRjv-DkU6CXvKfXAF8n1b9ksbhPXq0DRbSTj-iyN3G2GM4W5XML46pWYgefjQ9x7zpwyaMuYwWIZOec--QDdbAHYwK_oKAzOp3cAPXNQEsW0-poRliEWUPyPG1t0poQuFZLQh97jpVLQeXVwAef67BuG1-dwagBhuSgOUQLdd8MLJ0qCxm90iC4L-Z1RXttSD3vcW0ITu7dw3taRajQZdeF_e3igdIWxSLowKaWLVfQf4Ei2x2UbUOFcBjPG4A");'>
+<div class="relative z-10 flex max-w-4xl flex-col gap-6 text-center animate-fade-in-up">
+<div class="flex flex-col gap-2">
+<span class="text-sm font-bold uppercase tracking-wider text-white/90">Chào mừng đến với thiên đường biển đảo</span>
+<h2 class="font-display text-4xl font-black leading-tight tracking-tight text-white drop-shadow-md sm:text-5xl md:text-6xl">
+                                Khám phá vẻ đẹp bất tận của Nha Trang
+                            </h2>
+<p class="mx-auto max-w-2xl text-base font-medium text-white/90 sm:text-lg">
+                                Trải nghiệm kỳ nghỉ trong mơ với các tour du lịch chất lượng cao, giá tốt nhất thị trường và dịch vụ tận tâm.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Floating Search Widget -->
+<div class="relative z-20 mx-auto -mt-16 w-full max-w-5xl px-4 sm:px-6">
+<div class="rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100 dark:bg-background-dark dark:shadow-none dark:ring-gray-800">
+<div class="flex flex-col gap-4 lg:flex-row lg:items-end">
+<div class="flex-1 space-y-2">
+<label class="text-xs font-bold uppercase text-text-muted">Ngày khởi hành</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-3 flex items-center text-text-muted">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<input class="w-full rounded-xl border-none bg-slate-50 py-3 pl-10 pr-4 text-sm font-medium text-text-main shadow-sm focus:ring-2 focus:ring-primary dark:bg-gray-800" placeholder="Chọn ngày" type="date"/>
+</div>
+</div>
+<div class="flex-1 space-y-2">
+<label class="text-xs font-bold uppercase text-text-muted">Loại Tour</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-3 flex items-center text-text-muted">
+<span class="material-symbols-outlined">tour</span>
+</div>
+<select class="w-full cursor-pointer appearance-none rounded-xl border-none bg-slate-50 py-3 pl-10 pr-10 text-sm font-medium text-text-main shadow-sm focus:ring-2 focus:ring-primary dark:bg-gray-800">
+<option>Tất cả các tour</option>
+<option>Tour 3 Đảo VIP</option>
+<option>Tour Lặn Biển</option>
+<option>City Tour Nha Trang</option>
+<option>VinWonders Trọn Gói</option>
+</select>
+<div class="absolute inset-y-0 right-3 flex items-center text-text-muted pointer-events-none">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex-1 space-y-2">
+<label class="text-xs font-bold uppercase text-text-muted">Số khách</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-3 flex items-center text-text-muted">
+<span class="material-symbols-outlined">group</span>
+</div>
+<input class="w-full rounded-xl border-none bg-slate-50 py-3 pl-10 pr-4 text-sm font-medium text-text-main shadow-sm focus:ring-2 focus:ring-primary dark:bg-gray-800" min="1" placeholder="Số người" type="number"/>
+</div>
+</div>
+<div class="w-full lg:w-auto">
+<button class="flex h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-primary px-8 text-base font-bold text-white shadow-lg shadow-primary/25 transition-all hover:bg-primary-dark hover:shadow-xl active:scale-95 lg:w-auto">
+<span class="material-symbols-outlined">search</span>
+                                    Tìm kiếm
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="mb-12 flex flex-col items-center text-center">
+<span class="mb-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">VỀ CHÚNG TÔI</span>
+<h2 class="text-3xl font-black text-text-main sm:text-4xl">Tại sao chọn Nha Trang Tourist?</h2>
+<p class="mt-4 max-w-2xl text-text-muted">Chúng tôi tự hào mang đến những trải nghiệm du lịch tuyệt vời nhất với dịch vụ chuyên nghiệp và tận tâm.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<!-- Feature 1 -->
+<div class="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
+<div class="flex size-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main">Uy tín hàng đầu</h3>
+<p class="mt-2 text-sm text-text-muted">Hơn 10 năm kinh nghiệm tổ chức tour biển đảo tại Nha Trang.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
+<div class="flex size-12 items-center justify-center rounded-xl bg-green-50 text-green-600 transition-colors group-hover:bg-green-600 group-hover:text-white">
+<span class="material-symbols-outlined">paid</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main">Giá tốt nhất</h3>
+<p class="mt-2 text-sm text-text-muted">Cam kết giá gốc tận xưởng, không qua trung gian.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
+<div class="flex size-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors group-hover:bg-orange-600 group-hover:text-white">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main">Hỗ trợ 24/7</h3>
+<p class="mt-2 text-sm text-text-muted">Đội ngũ nhân viên nhiệt tình sẵn sàng hỗ trợ bạn mọi lúc.</p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="group flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md dark:border-gray-800 dark:bg-gray-900">
+<div class="flex size-12 items-center justify-center rounded-xl bg-purple-50 text-purple-600 transition-colors group-hover:bg-purple-600 group-hover:text-white">
+<span class="material-symbols-outlined">thumb_up</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main">Chất lượng 5 sao</h3>
+<p class="mt-2 text-sm text-text-muted">Hàng ngàn đánh giá 5 sao từ khách hàng hài lòng.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Tours Section -->
+<section class="bg-accent/30 py-16 dark:bg-background-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+<div>
+<h2 class="text-3xl font-black text-text-main sm:text-4xl">Tour Nha Trang Nổi Bật</h2>
+<p class="mt-2 text-text-muted">Những tour được du khách yêu thích và lựa chọn nhiều nhất</p>
+</div>
+<a class="group flex items-center gap-1 text-sm font-bold text-primary hover:text-primary-dark" href="#">
+                            Xem tất cả tour
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<!-- Tour Card 1 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:shadow-lg dark:bg-gray-900">
+<div class="relative aspect-[4/3] w-full overflow-hidden">
+<div class="absolute right-3 top-3 z-10 rounded-lg bg-red-500 px-2 py-1 text-xs font-bold text-white shadow-sm">-20%</div>
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Tourist boat on crystal clear blue water near islands" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQySDodirJDeibHSkTs7wpYuTqycCmbLFpqlT9ZwMT6ZAL2foAVTvmAJQy5XhPmr87Z7f1pjc5j_J4PkzyLhrNP6oOPEvt5Su6OnBaukVbOlOm_3UpYiCELeQUjwjfQjYrSatZpuAkgVL2YVc0jpBn3CRnuv-1AYaRjJU7vzpg1o7-T7_7QOxzuAUsP2Z_ApajJtmSv_mN6Cne1NO8fc_747f7RhF5Hx3g9F9ErnscwKj2Xc8aPQ8WG5_zH9Seo7oEOACStneQFA"/>
+</div>
+<div class="flex flex-1 flex-col p-5">
+<div class="mb-2 flex items-center gap-1 text-xs font-medium text-text-muted">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>8:00 - 16:00</span>
+<span class="mx-2">•</span>
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>Ghép đoàn</span>
+</div>
+<h3 class="mb-2 text-lg font-bold leading-tight text-text-main group-hover:text-primary">
+<a href="#">Tour 3 Đảo VIP Cano Cao Cấp - Hòn Mun - Làng Chài</a>
+</h3>
+<div class="mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="ml-1 text-xs text-text-muted">(128 đánh giá)</span>
+</div>
+<div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 dark:border-gray-800">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-text-muted line-through">750.000đ</span>
+<span class="text-xl font-black text-primary">550.000đ</span>
+</div>
+<button class="rounded-lg bg-primary/10 px-3 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-white">
+                                        Đặt ngay
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Tour Card 2 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:shadow-lg dark:bg-gray-900">
+<div class="relative aspect-[4/3] w-full overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="VinWonders Nha Trang castle and amusement park view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ-S48LpL11LPbcruZj4yNWiUMZ-_xFcAlxbzWZR51im1ISsy9v18i8TxQsP76xCeQRcv5XM2qfXre2HVKB8l1ml6NNHHmFLgroAyBgrB_qi5rqknq25yOWkrJJY6bBeAwPdG1cHuK4VuZmR4oH7ALCdc2ellVzPGLXGLEH_dKx4LplUaTP6dSXtnRAVEDfk1gLHf06ULJvglOHW_eOAXho18sjCLzsWIyf-5zPawGHF0xO89RH5r_ZmrHLapXjXq5GX9SnTKw5g"/>
+</div>
+<div class="flex flex-1 flex-col p-5">
+<div class="mb-2 flex items-center gap-1 text-xs font-medium text-text-muted">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>1 ngày</span>
+<span class="mx-2">•</span>
+<span class="material-symbols-outlined text-[16px]">confirmation_number</span>
+<span>Vé QR Code</span>
+</div>
+<h3 class="mb-2 text-lg font-bold leading-tight text-text-main group-hover:text-primary">
+<a href="#">Vé VinWonders Nha Trang - Trải Nghiệm Không Giới Hạn</a>
+</h3>
+<div class="mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star_half</span>
+<span class="ml-1 text-xs text-text-muted">(856 đánh giá)</span>
+</div>
+<div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 dark:border-gray-800">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-text-muted">Giá từ</span>
+<span class="text-xl font-black text-primary">800.000đ</span>
+</div>
+<button class="rounded-lg bg-primary/10 px-3 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-white">
+                                        Đặt ngay
+                                    </button>
+</div>
+</div>
+</div>
+<!-- Tour Card 3 -->
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all hover:shadow-lg dark:bg-gray-900">
+<div class="relative aspect-[4/3] w-full overflow-hidden">
+<div class="absolute right-3 top-3 z-10 rounded-lg bg-primary px-2 py-1 text-xs font-bold text-white shadow-sm">Hot</div>
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Diving underwater looking at coral reef" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsKHBGBHNBUF7czc9OjGmgnJVF3S0wwfqlwRk_cf_qLQNre2uE1b9hFKhvIkGre3PKEF-LaReyRJqNoQ392_k-UTj6_-iEyn3txl6FhRmB34ByglYMzLr6wopRj_6M1W8kMpJKAEJGmsSnFuV1qEhvQGX2htzn1Mhb4tYkf30UkHqT8tr4EOpeQ7XtYCi5EUB21H5fvnUoV7kToJnCN9Qyse_kWI8lnblqh0Gl2g9Yzw_p62dijpN7G1FyuMDbdPe8nIIQZhpD4w"/>
+</div>
+<div class="flex flex-1 flex-col p-5">
+<div class="mb-2 flex items-center gap-1 text-xs font-medium text-text-muted">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>4 giờ</span>
+<span class="mx-2">•</span>
+<span class="material-symbols-outlined text-[16px]">scuba_diving</span>
+<span>Lặn biển</span>
+</div>
+<h3 class="mb-2 text-lg font-bold leading-tight text-text-main group-hover:text-primary">
+<a href="#">Tour Lặn Biển Scuba Diving Ngắm San Hô Hòn Mun</a>
+</h3>
+<div class="mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm fill-current">star</span>
+<span class="ml-1 text-xs text-text-muted">(45 đánh giá)</span>
+</div>
+<div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 dark:border-gray-800">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-text-muted">Giá từ</span>
+<span class="text-xl font-black text-primary">950.000đ</span>
+</div>
+<button class="rounded-lg bg-primary/10 px-3 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-white">
+                                        Đặt ngay
+                                    </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA Section -->
+<section class="py-16">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="relative overflow-hidden rounded-3xl bg-primary px-6 py-16 text-center shadow-2xl sm:px-12 sm:py-24">
+<!-- Background Pattern -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 2px, transparent 2px); background-size: 30px 30px;">
+</div>
+<div class="relative z-10 mx-auto max-w-2xl">
+<h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Bạn đã sẵn sàng cho kỳ nghỉ?</h2>
+<p class="mt-4 text-lg text-blue-100">Đăng ký nhận tin để không bỏ lỡ các ưu đãi tour Nha Trang hot nhất mùa hè này.</p>
+<div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+<input class="h-12 w-full rounded-xl border-none bg-white/10 px-4 text-white placeholder-blue-200 backdrop-blur-sm focus:ring-2 focus:ring-white/50 sm:w-80" placeholder="Nhập email của bạn" type="email"/>
+<button class="h-12 w-full rounded-xl bg-white px-8 font-bold text-primary transition-colors hover:bg-blue-50 sm:w-auto">
+                                    Đăng ký ngay
+                                </button>
+</div>
+<p class="mt-4 text-xs text-blue-200">Chúng tôi cam kết bảo mật thông tin của bạn.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-slate-200 pt-16 pb-8 dark:bg-background-dark dark:border-gray-800">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-4">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+<span class="text-xl font-black tracking-tight">Nha Trang Tourist</span>
+</div>
+<p class="text-sm text-text-muted leading-relaxed">
+                            Công ty du lịch hàng đầu tại Nha Trang. Chuyên tổ chức tour đảo, đặt phòng khách sạn, vé máy bay và cho thuê xe du lịch.
+                        </p>
+<div class="flex gap-4 mt-2">
+<a class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-text-muted transition-colors hover:bg-primary hover:text-white dark:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-text-muted transition-colors hover:bg-primary hover:text-white dark:bg-gray-800" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main">Về công ty</h4>
+<ul class="flex flex-col gap-3">
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Giới thiệu</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Tuyển dụng</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Đối tác</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main">Hỗ trợ khách hàng</h4>
+<ul class="flex flex-col gap-3">
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Chính sách bảo mật</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Điều khoản dịch vụ</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Hướng dẫn đặt tour</a></li>
+<li><a class="text-sm text-text-muted hover:text-primary" href="#">Chính sách hoàn hủy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main">Liên hệ</h4>
+<ul class="flex flex-col gap-4">
+<li class="flex items-start gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined shrink-0 text-lg text-primary">location_on</span>
+<span>78 Tuệ Tĩnh, Lộc Thọ, Nha Trang, Khánh Hòa</span>
+</li>
+<li class="flex items-center gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined shrink-0 text-lg text-primary">phone</span>
+<span>0987 654 321</span>
+</li>
+<li class="flex items-center gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined shrink-0 text-lg text-primary">mail</span>
+<span>booking@nhatrangtourist.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="mt-12 border-t border-slate-100 pt-8 text-center dark:border-gray-800">
+<p class="text-sm text-text-muted">© 2024 Nha Trang Tourist. All rights reserved. Designed for demo purposes.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

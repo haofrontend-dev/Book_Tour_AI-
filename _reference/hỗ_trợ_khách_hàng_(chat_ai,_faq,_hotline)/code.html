@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hỗ trợ khách hàng - Nha Trang Tour</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "primary-dark": "#0b63c1",
+                        "accent": "#fde047", // Yellow
+                        "accent-light": "#fef9c3",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-50 antialiased selection:bg-primary selection:text-white">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-white dark:bg-[#1a2632] border-b border-slate-200 dark:border-slate-700">
+<div class="flex items-center justify-between px-4 lg:px-10 py-3 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">travel_explore</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Nha Trang Tour</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Trang chủ</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Tour đảo</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Khách sạn</a>
+<a class="text-primary font-bold text-sm leading-normal" href="#">Hỗ trợ</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Liên hệ</a>
+</nav>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold shadow-md shadow-blue-200 dark:shadow-none">
+<span class="truncate">Đặt ngay</span>
+</button>
+</div>
+<div class="lg:hidden">
+<span class="material-symbols-outlined text-slate-700 dark:text-white cursor-pointer">menu</span>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="relative w-full bg-slate-900">
+<div class="absolute inset-0 bg-cover bg-center opacity-60 mix-blend-overlay" data-alt="Nha Trang beach turquoise water aerial view" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAUN5K9YAcxrNw1m43yq3WXezgJuYLczL1G3Z8JkcS0q7QwfPqxVjg3wGXfwudDteuDoEyXhpqtjfxXI2mleyLZKhq1uAoSlA__WSQjTIOYSCYqmN1ynf03Wlb_LPFccUexqd2Y2Bb_bwR9eBXNWyVXJtPFYw-84AA-XZaaXtz3dKBqjtoGhcrFol9KYZtKICOgMR1lDjO1hCtZyy77h-oU_SsVB1x7gZh555-y5qdruZ3WZn-XfEFjShsSozYajYT7wwyuW8RM_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-background-light dark:to-background-dark"></div>
+<div class="relative layout-container flex flex-col items-center justify-center pt-16 pb-24 px-4 md:px-10">
+<div class="text-center max-w-3xl flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 backdrop-blur-sm w-fit mx-auto">
+<span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+<span class="text-xs font-medium text-white">Hỗ trợ trực tuyến 24/7</span>
+</div>
+<h1 class="text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.02em]">
+                    Trung tâm hỗ trợ khách hàng
+                </h1>
+<p class="text-slate-200 text-base md:text-lg font-light max-w-xl mx-auto">
+                    Chúng tôi luôn sẵn sàng lắng nghe và giải đáp mọi thắc mắc của bạn về chuyến đi Nha Trang.
+                </p>
+<!-- Search Bar -->
+<div class="mt-6 w-full max-w-lg mx-auto">
+<label class="flex w-full items-center h-14 bg-white dark:bg-[#1a2632] rounded-xl shadow-lg border border-slate-200 dark:border-slate-700 overflow-hidden group focus-within:ring-2 ring-primary/50 transition-all">
+<div class="pl-4 pr-3 text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full h-full bg-transparent border-none text-slate-900 dark:text-white placeholder:text-slate-400 focus:ring-0 text-sm md:text-base" placeholder="Tìm kiếm câu hỏi (ví dụ: Hủy tour, hoàn tiền...)"/>
+<button class="mr-1.5 h-11 px-6 bg-primary hover:bg-primary-dark text-white text-sm font-bold rounded-lg transition-colors">
+                            Tìm
+                        </button>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content Layout -->
+<div class="relative -mt-16 px-4 md:px-10 pb-20 max-w-[1440px] mx-auto w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: AI Chat Interface (Span 7) -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Chat Window -->
+<div class="bg-white dark:bg-[#1a2632] rounded-2xl shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-700 overflow-hidden flex flex-col h-[650px]">
+<!-- Header -->
+<div class="px-6 py-4 border-b border-slate-100 dark:border-slate-700 flex items-center justify-between bg-gradient-to-r from-blue-50/50 to-white dark:from-slate-800 dark:to-slate-800">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border border-primary/20">
+<img alt="AI Assistant Avatar" class="w-full h-full object-cover" data-alt="AI robot avatar simple illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG-RFsB3U5iYXkA6j6AiC88IgCWeRbCSHzWyy1I9wlsqhQhOFNuUjOlUWSAoH4lFggR094bbZ-UcKQoXSnVtwhwio_bUymWr6IF8FjJfXY28OditgR0AJMDfil-i91ytZvjKB_1WVT4WZZEP5PFgM-QB3i0q3A02C03OcFuQAUQdIUW8mkdpjEP5sXV8i1iEFOQ5WWejFXdT3l9xbbpFOnrH2g9tRUvKIr_xiEYrDTRx-lkS-cJ3ILYHb5fzPNNBSuMKS7_brYQg"/>
+</div>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white dark:border-slate-800 rounded-full"></span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-white font-bold text-base">Trợ lý ảo Nha Trang</h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-primary">bolt</span>
+                                    Trả lời ngay lập tức
+                                </p>
+</div>
+</div>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Chat History -->
+<div class="flex-1 overflow-y-auto p-4 md:p-6 space-y-6 bg-slate-50 dark:bg-[#131d26]" style="scroll-behavior: smooth;">
+<!-- System Date -->
+<div class="flex justify-center">
+<span class="text-xs font-medium text-slate-400 bg-slate-200/50 dark:bg-slate-700/50 px-3 py-1 rounded-full">Hôm nay</span>
+</div>
+<!-- Bot Message -->
+<div class="flex items-end gap-3">
+<div class="w-8 h-8 rounded-full bg-primary/10 overflow-hidden flex-shrink-0">
+<img alt="AI Avatar" class="w-full h-full" data-alt="AI robot avatar icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTXUVjf2h1cMUoOKaUpgZjmSq5EXOxGSaKu3KaamCBbVAS48dg6Pn_4V_t7ERrjo4AjhTX-zsu81K5-cGcK4Rq9KhntW24FINki2VEFM68a3Lt2sb4JcCAnDYk6Zp6gTJsCwNi93Y_3hr0OWuVQtiGxyPvBKiLk8mbzDP9oLkLhAxrCTbjBprBElMBj1wlkh4e4KiV-fkbuAvF5YdETnH6GOb9MIV40L7WgaTHTDtHVtnPD3UeDHb8CU61sGEY8EwPj8h2DYjryA"/>
+</div>
+<div class="flex flex-col gap-1 items-start max-w-[85%]">
+<span class="text-xs text-slate-500 ml-1">Trợ lý AI • 09:41</span>
+<div class="bg-white dark:bg-[#1a2632] border border-slate-100 dark:border-slate-700 p-4 rounded-2xl rounded-bl-none shadow-sm text-slate-800 dark:text-slate-200 text-sm leading-relaxed">
+<p>Xin chào! 👋 Tôi là trợ lý ảo AI của Nha Trang Tour. Tôi có thể giúp bạn tìm tour đảo, đặt phòng khách sạn hoặc kiểm tra thông tin thời tiết. Bạn cần hỗ trợ gì không?</p>
+</div>
+</div>
+</div>
+<!-- Suggestion Chips -->
+<div class="pl-11 flex flex-wrap gap-2">
+<button class="bg-blue-50 hover:bg-blue-100 dark:bg-blue-900/20 dark:hover:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-medium py-2 px-4 rounded-lg border border-blue-100 dark:border-blue-800 transition-colors">
+                                🏝 Tour 3 Đảo VIP
+                            </button>
+<button class="bg-blue-50 hover:bg-blue-100 dark:bg-blue-900/20 dark:hover:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-medium py-2 px-4 rounded-lg border border-blue-100 dark:border-blue-800 transition-colors">
+                                🚗 Xe đưa đón sân bay
+                            </button>
+<button class="bg-blue-50 hover:bg-blue-100 dark:bg-blue-900/20 dark:hover:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-medium py-2 px-4 rounded-lg border border-blue-100 dark:border-blue-800 transition-colors">
+                                🌦 Thời tiết hôm nay
+                            </button>
+</div>
+<!-- User Message -->
+<div class="flex items-end gap-3 flex-row-reverse">
+<div class="w-8 h-8 rounded-full bg-slate-200 overflow-hidden flex-shrink-0">
+<img alt="User Avatar" class="w-full h-full" data-alt="Generic user silhouette avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd413uIMNHNVNn339yI_O25NzkjDzvq1tr2pmNbG5Hb66HSRIlZjj-u805KtP63eOCwkz23l3ubUdqLr4KW4AQmom6WUdb48H8gReEREkY8n4GUX7q19FmZglXljSQlI5T2M9Wi-irqh2s4t4cJGERwuKyLYu34FVyozhjAa9bBM_mmHlA9edJeHfSMLWvgDoGb0Y7BIiXV5p4GCyhtQi8QJsPnuYPzBU5PAXIMU3PvG340k_TkQI3WCIU4wiyysb4fs1waW-Sgg"/>
+</div>
+<div class="flex flex-col gap-1 items-end max-w-[85%]">
+<span class="text-xs text-slate-500 mr-1">Bạn • 09:42</span>
+<div class="bg-primary text-white p-4 rounded-2xl rounded-br-none shadow-md shadow-blue-500/10 text-sm leading-relaxed">
+<p>Cho mình hỏi chính sách hủy vé tour đảo như thế nào?</p>
+</div>
+</div>
+</div>
+<!-- Bot Response (Typing) -->
+<div class="flex items-end gap-3">
+<div class="w-8 h-8 rounded-full bg-primary/10 overflow-hidden flex-shrink-0">
+<img alt="AI Avatar" class="w-full h-full" data-alt="AI robot avatar icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAODYecpRpHtelof5QAK4dcuE6AxIgSdcnuQZIKS_71oPqvumtMU3vvtH6aoXRM6MGWgp4sFpWiunFJu-5LkUmXewi0CfJpNBqvNRznQzuZG1kOC64MIA-QCvDfhMgrwQi9YjCLWsKAZW9te_trJrLagoi_x6g7MBDLV4a46bfUVDSHD3J_7ZCrKtGjftGkIXJhW2p2Hy_C-XZL8j_Evk9kUGx5JK9vg8wqK61TP-Cjgeh54YmyXIO7ONfxpeZ8uFRXew9Hk_WRLA"/>
+</div>
+<div class="flex flex-col gap-1 items-start max-w-[85%]">
+<span class="text-xs text-slate-500 ml-1">Trợ lý AI • Vừa xong</span>
+<div class="bg-white dark:bg-[#1a2632] border border-slate-100 dark:border-slate-700 p-4 rounded-2xl rounded-bl-none shadow-sm text-slate-800 dark:text-slate-200 text-sm leading-relaxed">
+<p class="font-bold mb-2 text-primary">Chính sách hủy vé:</p>
+<ul class="list-disc pl-4 space-y-1 mb-3 text-slate-600 dark:text-slate-300">
+<li>Hủy trước <strong>24h</strong>: Hoàn tiền 100%.</li>
+<li>Hủy trước <strong>12h</strong>: Hoàn tiền 50%.</li>
+<li>Hủy sau 12h hoặc không đến: Không hoàn tiền.</li>
+</ul>
+<p class="text-slate-500 text-xs italic">Lưu ý: Thời gian tính theo giờ khởi hành của tour.</p>
+<div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-700 flex gap-2">
+<button class="flex-1 text-xs bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 py-2 rounded font-medium transition-colors">Xem chi tiết</button>
+<button class="flex-1 text-xs bg-accent-light hover:bg-accent/30 text-yellow-800 border border-yellow-200 py-2 rounded font-medium transition-colors">Liên hệ nhân viên</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-4 bg-white dark:bg-[#1a2632] border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-[#131d26] rounded-xl p-2 border border-slate-200 dark:border-slate-600 focus-within:border-primary transition-colors">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors rounded-full hover:bg-blue-50 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-slate-900 dark:text-white text-sm placeholder:text-slate-400" placeholder="Nhập tin nhắn..." type="text"/>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors rounded-full hover:bg-blue-50 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-[20px] fill-1">sentiment_satisfied</span>
+</button>
+<button class="p-2 bg-primary hover:bg-primary-dark text-white rounded-lg transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Info & FAQ (Span 5) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Contact Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4">
+<!-- Hotline -->
+<div class="bg-white dark:bg-[#1a2632] p-5 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:shadow-md transition-shadow group cursor-pointer relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-accent/20 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex flex-col gap-3 relative z-10">
+<div class="w-10 h-10 rounded-full bg-accent/20 text-yellow-700 dark:text-yellow-500 flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-slate-500 text-xs font-medium uppercase tracking-wider">Hotline 24/7</p>
+<p class="text-slate-900 dark:text-white text-lg font-bold">1900 6868</p>
+</div>
+</div>
+</div>
+<!-- Zalo -->
+<div class="bg-white dark:bg-[#1a2632] p-5 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:shadow-md transition-shadow group cursor-pointer relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-blue-100 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex flex-col gap-3 relative z-10">
+<div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div>
+<p class="text-slate-500 text-xs font-medium uppercase tracking-wider">Chat Zalo</p>
+<p class="text-slate-900 dark:text-white text-lg font-bold">098 123 4567</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Email Support -->
+<div class="bg-gradient-to-r from-primary to-blue-600 rounded-xl p-6 text-white shadow-lg shadow-blue-500/30 flex items-center justify-between">
+<div>
+<p class="text-blue-100 text-xs font-medium uppercase tracking-wider mb-1">Email Hỗ Trợ</p>
+<p class="text-white text-lg font-bold">support@nhatrangtour.vn</p>
+</div>
+<div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined">mail</span>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="bg-white dark:bg-[#1a2632] rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">help</span>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Câu hỏi thường gặp</h3>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 (Open) -->
+<div class="border border-blue-100 dark:border-slate-600 bg-blue-50/50 dark:bg-slate-800/50 rounded-lg overflow-hidden">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-sm font-bold text-slate-800 dark:text-white">Làm sao để đặt tour trực tuyến?</span>
+<span class="material-symbols-outlined text-primary text-sm transform rotate-180">expand_more</span>
+</button>
+<div class="px-4 pb-4 pt-0 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-blue-100 dark:border-slate-600 mt-2 pt-3">
+                                Bạn có thể chọn tour mong muốn trên trang chủ, chọn ngày đi và số lượng người, sau đó nhấn nút "Đặt ngay". Hệ thống sẽ hướng dẫn bạn thanh toán qua thẻ hoặc chuyển khoản.
+                            </div>
+</div>
+<!-- FAQ Item 2 (Closed) -->
+<div class="border border-slate-100 dark:border-slate-700 rounded-lg hover:border-primary/30 transition-colors">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Trẻ em có được miễn phí không?</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">expand_more</span>
+</button>
+</div>
+<!-- FAQ Item 3 (Closed) -->
+<div class="border border-slate-100 dark:border-slate-700 rounded-lg hover:border-primary/30 transition-colors">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Tôi có thể thay đổi ngày đi sau khi đặt?</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">expand_more</span>
+</button>
+</div>
+<!-- FAQ Item 4 (Closed) -->
+<div class="border border-slate-100 dark:border-slate-700 rounded-lg hover:border-primary/30 transition-colors">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Tour có bao gồm ăn trưa không?</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">expand_more</span>
+</button>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-700 text-center">
+<a class="text-primary text-sm font-bold hover:underline" href="#">Xem tất cả câu hỏi</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

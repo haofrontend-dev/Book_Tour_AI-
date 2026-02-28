@@ -1,0 +1,123 @@
+[
+    {
+        "id": 1,
+        "title": "Tour 3 Đảo VIP: Hòn Mun - Làng Chài - Hòn Tằm",
+        "price": 650000,
+        "old_price": 850000,
+        "duration": "1 ngày (8:00 - 16:00)",
+        "description": "Khám phá vẻ đẹp bất tận của vịnh Nha Trang với hành trình 3 đảo VIP. Trải nghiệm cano cao tốc, lặn ngắm san hô tại Hòn Mun, thưởng thức hải sản tại Làng Chài và tắm bùn tại Hòn Tằm.",
+        "itinerary": [
+            "08:00: Đón khách",
+            "09:00: Hòn Mun (Lặn ngắm san hô)",
+            "11:30: Ăn trưa tại Làng Chài",
+            "13:30: Hòn Tằm Resort (Tắm bùn)",
+            "16:00: Kết thúc tour"
+        ],
+        "includes": [
+            "Xe đưa đón tại trung tâm TP",
+            "Cano cao tốc đời mới",
+            "Vé vào cổng các đảo",
+            "Vé tắm bùn Hòn Tằm",
+            "Ăn trưa thực đơn hải sản",
+            "Bảo hiểm du lịch"
+        ],
+        "excludes": [
+            "Thuế VAT",
+            "Chi phí cá nhân",
+            "Trò chơi thể thao nước"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "VinWonders Nha Trang trọn gói",
+        "price": 800000,
+        "old_price": 880000,
+        "duration": "Trong ngày",
+        "description": "Vé vui chơi không giới hạn tại VinWonders Nha Trang bao gồm cáp treo 2 chiều. Khám phá 6 phân khu trò chơi đẳng cấp thế giới.",
+        "itinerary": [],
+        "includes": [
+            "Vé cáp treo 2 chiều",
+            "Vui chơi tất cả các trò chơi"
+        ],
+        "excludes": [
+            "Ăn uống",
+            "Chi phí cá nhân"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Tour Hang Rái - Vĩnh Hy - Vườn Nho",
+        "price": 550000,
+        "old_price": null,
+        "duration": "1 ngày (7:30 - 17:00)",
+        "description": "Khám phá cung đường biển đẹp nhất Việt Nam. Tham quan Hang Rái, vịnh Vĩnh Hy và vườn nho Ninh Thuận.",
+        "itinerary": [
+            "07:30: Đón khách",
+            "09:15: Đồng Cừu Suối Tiên",
+            "10:30: Vịnh Vĩnh Hy",
+            "12:00: Ăn trưa",
+            "13:30: Hang Rái",
+            "15:00: Vườn Nho",
+            "17:00: Kết thúc"
+        ],
+        "includes": [
+            "Xe đưa đón",
+            "Ăn trưa",
+            "Vé tham quan",
+            "Nước suối"
+        ],
+        "excludes": [
+            "VAT",
+            "Chi phí cá nhân"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Du thuyền Emperor Cruises ngắm hoàng hôn",
+        "price": 1250000,
+        "old_price": 1500000,
+        "duration": "4 tiếng (17:00 - 21:00)",
+        "description": "Trải nghiệm sang trọng trên du thuyền 5 sao Emperor Cruises. Thưởng thức tiệc cocktail ngắm hoàng hôn và bữa tối tôm hùm.",
+        "itinerary": [
+            "17:00: Đón khách tại cảng",
+            "17:30 - 18:30: Ngắm hoàng hôn & Cocktail",
+            "18:30 - 20:30: Ăn tối & Nhạc sống",
+            "21:00: Kết thúc"
+        ],
+        "includes": [
+            "Cocktail",
+            "Ăn tối tôm hùm",
+            "Nhạc sống",
+            "Xe đưa đón"
+        ],
+        "excludes": [
+            "VAT",
+            "Đồ uống phát sinh"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Tour Điệp Sơn - Dốc Lết",
+        "price": 600000,
+        "old_price": 700000,
+        "duration": "1 ngày (7:30 - 16:30)",
+        "description": "Chinh phục con đường đi bộ giữa biển độc đáo tại Điệp Sơn và tắm biển tại bãi Dốc Lết hoang sơ.",
+        "itinerary": [
+            "07:30: Đón khách",
+            "09:30: Đảo Điệp Sơn",
+            "11:30: Ăn trưa",
+            "13:30: KDL Dốc Lết",
+            "16:30: Kết thúc"
+        ],
+        "includes": [
+            "Xe đưa đón",
+            "Cano/Tàu",
+            "Ăn trưa",
+            "Vé tham quan"
+        ],
+        "excludes": [
+            "VAT",
+            "Chi phí cá nhân"
+        ]
+    }
+]

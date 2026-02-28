@@ -1,0 +1,38 @@
+{
+    "faq": [
+        {
+            "question": "Làm sao để đặt tour trực tuyến?",
+            "answer": "Bạn có thể chọn tour mong muốn trên trang chủ, chọn ngày đi và số lượng người, sau đó nhấn nút 'Đặt ngay'."
+        },
+        {
+            "question": "Trẻ em có được miễn phí không?",
+            "answer": "Trẻ em dưới 1m miễn phí. Từ 1m-1m3 tính 70% vé. Trên 1m3 tính vé người lớn."
+        },
+        {
+            "question": "Tôi có thể thay đổi ngày đi sau khi đặt?",
+            "answer": "Có, miễn phí đổi ngày trước 48h khởi hành. Trong vòng 24-48h có thể có phí."
+        },
+        {
+            "question": "Tour có bao gồm ăn trưa không?",
+            "answer": "Đa số tour trong ngày đều bao gồm ăn trưa. Vui lòng xem mục 'Bao gồm' chi tiết từng tour."
+        }
+    ],
+    "policy": {
+        "cancellation": [
+            "Hủy trước 24h: Hoàn tiền 100%",
+            "Hủy trước 12h: Hoàn tiền 50%",
+            "Hủy sau 12h hoặc không đến: Không hoàn tiền"
+        ],
+        "payment": [
+            "Thanh toán chuyển khoản ngân hàng",
+            "Thanh toán thẻ tín dụng/ATM",
+            "Thanh toán tiền mặt tại văn phòng hoặc khi đón (cần cọc trước)"
+        ]
+    },
+    "contact": {
+        "hotline": "1900 6868",
+        "zalo": "098 123 4567",
+        "email": "support@nhatrangtour.vn",
+        "address": "78 Hùng Vương, Lộc Thọ, Nha Trang"
+    }
+}
